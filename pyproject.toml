@@ -1,13 +1,25 @@
 [project]
 name = "django-robots-manager"
-version = "6.2.2"
-description = "Robots exclusion application for Django, complementing Sitemaps. Continuation of django-robots 6.x after a long pause in upstream releases."
+version = "6.2.3"
+description = "Manage robots.txt through the Django admin with rules for multiple sites, sitemap links, and Yandex Clean-param directives."
 readme = "README.md"
 authors = [{ name = "Artem Fabrikov", email = "a.fabrikov1406@yandex.ru" }]
 license = "BSD-3-Clause"
 license-files = ["LICENSE.txt"]
 requires-python = ">=3.10"
 dependencies = ["Django>=4.2"]
+keywords = [
+    "django",
+    "django-admin",
+    "django-robots",
+    "robots.txt",
+    "robots-txt",
+    "sitemap",
+    "seo",
+    "web-crawling",
+    "yandex",
+    "clean-param",
+]
 classifiers = [
     "Environment :: Web Environment",
     "Framework :: Django",
@@ -27,6 +39,8 @@ classifiers = [
     "Programming Language :: Python :: 3.14",
     "Programming Language :: Python :: 3.15",
     "Topic :: Internet :: WWW/HTTP :: Dynamic Content",
+    "Topic :: Internet :: WWW/HTTP :: Indexing/Search",
+    "Topic :: Internet :: WWW/HTTP :: Site Management",
 ]
 
 [project.urls]
